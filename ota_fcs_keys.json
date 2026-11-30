@@ -2497,6 +2497,22 @@
     "version": "11.3 beta 2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPad15,7"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "011e500b92170ff52cc5ba3eafc4b2040e38605f2d6ed5f8f080ced53c86c6fd.aea",
+    "key": "J8ElXNzkTWy0xPyyCbXXgG/20BhDCCxXHa1VnjtSsKk=",
+    "models": [
+      "J481AP"
+    ],
+    "os": "iOS",
+    "size": 8052129792,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/06e08fe5-a9a4-4664-a6a5-87f9a22ab69e/com_apple_MobileAsset_SoftwareUpdate/011e500b92170ff52cc5ba3eafc4b2040e38605f2d6ed5f8f080ced53c86c6fd.aea",
+    "version": "27.3"
+  },
+  {
     "build": "22D60",
     "devices": [
       "iPhone17,3"
@@ -4408,6 +4424,22 @@
     "version": "18.0 beta 3"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch8,3"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "044b2311b54653bc5b4ae56ba7e78278737382388372746ac65223cb08efa4fe.aea",
+    "key": "2m4pYCBS+eDSqhB9sHKeuzDUYG1mehItscAXKljbXq8=",
+    "models": [
+      "N237bAP"
+    ],
+    "os": "iOS",
+    "size": 4250525696,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/941c708b-9fe4-4527-ac18-bf4f62828964/com_apple_MobileAsset_SoftwareUpdate/044b2311b54653bc5b4ae56ba7e78278737382388372746ac65223cb08efa4fe.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23N301",
     "devices": [
       "RealityDevice14,1"
@@ -5026,6 +5058,22 @@
     "key": "rYc8H/3VwWiZAT5GQDeyhLFJO8dQtwFBG0dRQuCYcrU=",
     "url": "https://updates.cdn-apple.com/2026SpringSeed/mobileassets/122-22271/39471737-1B81-40DC-BBE9-4EAAB11BF47E/com_apple_MobileAsset_RecoveryOSUpdate/05eaead554006c4f84d91f40f23a31392f5e365b604d65129ca2ee8731e8f1d5.aea",
     "version": "26.5 beta"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone17,1"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "05ee860eb4d9bf1704e3ba5e6dbbff1c120cf005006e09cdc37c34abcf2d6014.aea",
+    "key": "BuxbGXpn+XSH4CSvbXuNBnTNxxMcymQ4juj59f/2uNI=",
+    "models": [
+      "D93AP"
+    ],
+    "os": "iOS",
+    "size": 10077814784,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/0056a21e-89fa-4df5-95fe-918e692674e7/com_apple_MobileAsset_SoftwareUpdate/05ee860eb4d9bf1704e3ba5e6dbbff1c120cf005006e09cdc37c34abcf2d6014.aea",
+    "version": "27.3"
   },
   {
     "build": "24B5110a",
@@ -6629,6 +6677,22 @@
     "version": "2.5 beta 2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone17,4"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "0c7a8603701fa037ed83b2d11ac591cbed351f928bd3b6a36c139cc938711e18.aea",
+    "key": "BSAx6NarApWXttYm9HVuNcdZSKRwna2URPbcl8s8Ky8=",
+    "models": [
+      "D48AP"
+    ],
+    "os": "iOS",
+    "size": 9989824512,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/6d03b6c4-1c7b-4dc1-a47b-497e7098ebe9/com_apple_MobileAsset_SoftwareUpdate/0c7a8603701fa037ed83b2d11ac591cbed351f928bd3b6a36c139cc938711e18.aea",
+    "version": "27.3"
+  },
+  {
     "build": "22G84",
     "devices": [
       "iPad14,3",
@@ -7576,6 +7640,22 @@
     "version": "18.0 beta 2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone14,8"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "12475d23712e90254d6ba43be2f51f3a10e565a3a5af2b02835cef69d3977933.aea",
+    "key": "bUsDdz3K1OC7S4l9ZzSKP3BQxLJNky72ir0A/1fWS/w=",
+    "models": [
+      "D28AP"
+    ],
+    "os": "iOS",
+    "size": 8758775808,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/ae941d57-d3c6-482c-8c02-eb6fdd1d9e59/com_apple_MobileAsset_SoftwareUpdate/12475d23712e90254d6ba43be2f51f3a10e565a3a5af2b02835cef69d3977933.aea",
+    "version": "27.3"
+  },
+  {
     "build": "22J5567a",
     "devices": [
       "AudioAccessory6,1",
@@ -7690,6 +7770,22 @@
     "key": "jq8Vkjeznttb2Odthn9TERJlFR/YilQJofvuNmmnMcw=",
     "url": "https://updates.cdn-apple.com/2024SummerSeed/mobileassets/062-58701/2730920A-0F28-49C3-9BC1-AD6F7950EE0D/com_apple_MobileAsset_SoftwareUpdate/13586963ead2ca371a2469c66b78a6fcebed99a1f89ea42aa3ee3a7ab6a8f8c5.aea",
     "version": "18.0 beta 6"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,19"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "13719bfa0dc405cef53dcda07efb282894109aad4310a6a8bc9c25fd12d105bf.aea",
+    "key": "0FQfJHluvuXCG+btAyCVS3aQv0AeBiihldAA7ZD2Wf4=",
+    "models": [
+      "N228sAP"
+    ],
+    "os": "iOS",
+    "size": 4106354688,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/f65c0afc-44f1-4a26-a91f-d71fc996eab4/com_apple_MobileAsset_SoftwareUpdate/13719bfa0dc405cef53dcda07efb282894109aad4310a6a8bc9c25fd12d105bf.aea",
+    "version": "27.3"
   },
   {
     "build": "24K5298d",
@@ -7924,6 +8020,22 @@
     "os": "iOS",
     "size": 4277460992,
     "url": "https://updates.cdn-apple.com/2026FallSeed/a7ec1fc6-56ca-4a38-9d40-dd816ec32450/com_apple_MobileAsset_SoftwareUpdate/141b6fc48e8cc01f86d5d3507957a5476d65b500a1cb198a645178f81069c0b0.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV18,1"
+    ],
+    "documentation_id": "PreRelease",
+    "filename": "1421a6594f0184e0a549418e6433d458abd1d657bc4151bdcae3a2d49a602bfb.aea",
+    "key": "/86ViZJoOoG6MT6VsmETHKfSim8VKuZQxUs6B0xgAVg=",
+    "models": [
+      "J265AP"
+    ],
+    "os": "iOS",
+    "size": 5425340416,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/be2ca562-9839-45da-97e1-43500739a853/com_apple_MobileAsset_SoftwareUpdate/1421a6594f0184e0a549418e6433d458abd1d657bc4151bdcae3a2d49a602bfb.aea",
     "version": "27.3"
   },
   {
@@ -8377,6 +8489,22 @@
     "version": "27.0 beta 2"
   },
   {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV18,1"
+    ],
+    "documentation_id": "PreRelease",
+    "filename": "16fefbc03bb83d8b3cb7410c06a62bca9190e1223f16254d1d824c40c69dd787.aea",
+    "key": "7sLlfrwYe65ZG2GaMac08Cre8WDvrcAhNw6V0dA8obY=",
+    "models": [
+      "J265AP"
+    ],
+    "os": "iOS",
+    "size": 967532544,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/b445b39c-7f10-40b2-b4d1-9f053e57d3ec/com_apple_MobileAsset_SoftwareUpdate/16fefbc03bb83d8b3cb7410c06a62bca9190e1223f16254d1d824c40c69dd787.aea",
+    "version": "27.3"
+  },
+  {
     "build": "22U95",
     "devices": [
       "Watch7,11"
@@ -8790,6 +8918,22 @@
     "key": "R9oMnDyEN3wD/do+ZRzUPyvWc2m19YclNeVRZ2M4Nfo=",
     "url": "https://updates.cdn-apple.com/2025WinterFCS/mobileassets/082-04085/46B45E15-6B5A-45B7-9067-1DA4DD9E7ECA/com_apple_MobileAsset_SFRSoftwareUpdate/19e7aba50f30cb63d9a9260dd270c2c8143183476686ac24e0b25454a5b0754a.aea",
     "version": "15.3.2"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,15"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "1a06e33c37e25d474366f312606f5efbd465672385c1d969d5ed7cced2fbe506.aea",
+    "key": "CtHwLjAcnCSUwCVJRFbtRO86BJ/goP7u+RBXdSmJePs=",
+    "models": [
+      "N244sAP"
+    ],
+    "os": "iOS",
+    "size": 4034088960,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/985e6fdf-5db1-4ed5-a65d-bb2d4da7bcdd/com_apple_MobileAsset_SoftwareUpdate/1a06e33c37e25d474366f312606f5efbd465672385c1d969d5ed7cced2fbe506.aea",
+    "version": "27.3"
   },
   {
     "build": "24K5286g",
@@ -9503,6 +9647,22 @@
     "os": "iOS",
     "size": 3952996352,
     "url": "https://updates.cdn-apple.com/2026FallSeed/2e5ac60d-a0fa-4823-a718-ae3e1bc7e626/com_apple_MobileAsset_SoftwareUpdate/20a3a062a74a1f73d0d7a417293260b458493a02ff78f35b7e1d8eab4428321a.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch8,5"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "20f94303feb71aacd76246f673820fd972a75fc638b6e86ceb4db0b20dafc64f.aea",
+    "key": "OD4UPokAkgcjaz+itwHzmAJqfQ2CyZN/z2dUfcnbvNo=",
+    "models": [
+      "N238bAP"
+    ],
+    "os": "iOS",
+    "size": 4315885568,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/4c794e03-de1f-4fce-ac4e-d363dbb27650/com_apple_MobileAsset_SoftwareUpdate/20f94303feb71aacd76246f673820fd972a75fc638b6e86ceb4db0b20dafc64f.aea",
     "version": "27.3"
   },
   {
@@ -11207,6 +11367,20 @@
     "version": "26.1 beta 2"
   },
   {
+    "build": "24N5307a",
+    "devices": [
+      "RealityDevice17,1"
+    ],
+    "filename": "36ef8618389ca91da72d8f93b35a6586a38d2bffcd179ba5f32462f72b31c933.aea",
+    "key": "1uGUroZsY4J9Qybei+qKxKSxLW04r7/2SWc0VXY7LQI=",
+    "models": [
+      "N301aAP"
+    ],
+    "size": 335667200,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/bd58e1e9-6f1b-4bb6-800c-7d6999856786/com_apple_MobileAsset_RecoveryOSUpdate/36ef8618389ca91da72d8f93b35a6586a38d2bffcd179ba5f32462f72b31c933.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24M5359a",
     "devices": [
       "RealityDevice17,1"
@@ -11500,6 +11674,22 @@
     "key": "iPQRzMHh7xbX/ch6agSX6hsn6XlEZsjZW7+6Ih2+Hi8=",
     "url": "https://updates.cdn-apple.com/2026SpringSeed/mobileassets/122-40670/FB9B0E03-3898-4222-890E-47FE1E4150D8/com_apple_MobileAsset_SoftwareUpdate/3b6bcf9469d93bf0ddcb32b0a8fd3ec5d96122c28facb53c007ab77855969277.aea",
     "version": "26.5 beta 3"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,20"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "3bd12f30b81351114e527553e2c29edfc1727fca8ac16b09b76ea74ec7266349.aea",
+    "key": "r1j73WgY8QH6T1h1DcQy7GEJzLnfu2tjEk2OtwRTxmg=",
+    "models": [
+      "N228bAP"
+    ],
+    "os": "iOS",
+    "size": 4109926400,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/28840bce-a39b-4006-854d-b0c486f4d1fc/com_apple_MobileAsset_SoftwareUpdate/3bd12f30b81351114e527553e2c29edfc1727fca8ac16b09b76ea74ec7266349.aea",
+    "version": "27.3"
   },
   {
     "build": "26C5035r",
@@ -11823,6 +12013,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,18"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "3f23f8a602e530293ba4c89fc4fc2bdcad387185f2db4df4010864e0ae78ecf1.aea",
+    "key": "UYLFMmDRVzBuAwNMF3ZBkFOP8jqeh2cbn1GPdipAMHo=",
+    "models": [
+      "N227bAP"
+    ],
+    "os": "iOS",
+    "size": 4047450112,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/1bc234fd-85ed-423e-b14f-5f188b5ec633/com_apple_MobileAsset_SoftwareUpdate/3f23f8a602e530293ba4c89fc4fc2bdcad387185f2db4df4010864e0ae78ecf1.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24M5316k",
     "devices": [
       "RealityDevice14,1"
@@ -11922,6 +12128,42 @@
     "key": "m2Gaa05AT+pXE0GAFf022FhXLT9663VclD0BJ2nqhqE=",
     "url": "https://updates.cdn-apple.com/2026SpringFCS/mobileassets/122-37239/E58B5197-C2A5-4C86-B498-229CD5C1CFED/com_apple_MobileAsset_RecoveryOSUpdate/3fa5a8b6a6e37463ca4cf711b6c6e845dee1366dd342a508635a8b02753d668a.aea",
     "version": "26.5"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad15,8"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "3fbb2beeb9fde08b5c7bb04e2b3e19f858e0fdc945baed233a3bc5f62d9a30ae.aea",
+    "key": "FWg3pzFj/2HxoLJdl3cL3xZCvTRbx0778AsdNzQJf1c=",
+    "models": [
+      "J482AP"
+    ],
+    "os": "iOS",
+    "size": 8347623424,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/9f6c441a-c611-4d6f-a933-81d2b88b81a0/com_apple_MobileAsset_SoftwareUpdate/3fbb2beeb9fde08b5c7bb04e2b3e19f858e0fdc945baed233a3bc5f62d9a30ae.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone19,2",
+      "iPhone19,3",
+      "iPhone19,7"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "3fc98aae2b853d756b0c6e7b3f74d696aca6adbda362b61aa547536013592679.aea",
+    "key": "cZENDb2gMNx04AbCI6o+NghXDC8oB7K0nTSX0akw2RY=",
+    "models": [
+      "V63AP",
+      "V64AP",
+      "V64sAP"
+    ],
+    "os": "iOS",
+    "size": 11039563776,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/99acc208-74e5-4143-bcdd-85368f96a83e/com_apple_MobileAsset_SoftwareUpdate/3fc98aae2b853d756b0c6e7b3f74d696aca6adbda362b61aa547536013592679.aea",
+    "version": "27.3"
   },
   {
     "build": "22F75",
@@ -12283,6 +12525,22 @@
     "key": "sijyA6bdgT1PNpu2SXC1Bjqq8CnpL9y8sFj/Ye8CINE=",
     "url": "https://updates.cdn-apple.com/2026FallFCS/d0a8d3b9-8072-4130-b3b9-fd3449dca240/com_apple_MobileAsset_RecoveryOSUpdate/468ea7e7aa296d581ae757786d3da2d72f9a7cb43a6776a62b7032fa453b2867.aea",
     "version": "27.0.1"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,14"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "46be60039eaafda31da0ba39924cf2fb2c70ffa1de6ef3c839e806e8e0c9b424.aea",
+    "key": "CiHzDPo+oG0mTW8ho+PVGDEmW0coyKa6lCQFs4FHkmQ=",
+    "models": [
+      "N243bAP"
+    ],
+    "os": "iOS",
+    "size": 3953459200,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/47195425-369e-47fd-bf91-d9eee8b520d6/com_apple_MobileAsset_SoftwareUpdate/46be60039eaafda31da0ba39924cf2fb2c70ffa1de6ef3c839e806e8e0c9b424.aea",
+    "version": "27.3"
   },
   {
     "build": "23L5744d",
@@ -12707,6 +12965,22 @@
     "version": "26.0.1"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,3"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "4dc1626670e55f6058950b0d12a5ad3a1f2d6b976fe3155e8869ec850405b56f.aea",
+    "key": "/LLAyfn24JvfySR3B8cRRKP9IWq5Bw46EGDJLZv4Ap0=",
+    "models": [
+      "N208sAP"
+    ],
+    "os": "iOS",
+    "size": 4078735360,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/2618b4b2-5eaa-4144-8dc1-0b818b157310/com_apple_MobileAsset_SoftwareUpdate/4dc1626670e55f6058950b0d12a5ad3a1f2d6b976fe3155e8869ec850405b56f.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K157",
     "devices": [
       "AppleTV14,1"
@@ -12819,6 +13093,20 @@
     "key": "kcIR0462bO/19sbSEJS6NTFHrZYBGUASCnBNQBs7Ask=",
     "url": "https://updates.cdn-apple.com/2025WinterSeed/mobileassets/082-09766/5C7188CE-30C5-4BA8-BC76-3837CA567440/com_apple_MobileAsset_MacSoftwareUpdate/4f70cbde2d4a264184f4f32226b07b5c0f3e555bada7c76f106a7486a710aa5e.aea",
     "version": "15.4 beta 4"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV14,1"
+    ],
+    "filename": "4f88847a7b40efb1bee66155dedc53b95ce5b5ef9c68f2c7c4a8522222837cf4.aea",
+    "key": "sReAzlBI9I0bW7nD2oYPjfVGnTCEvQxQeXTuu85E4e0=",
+    "models": [
+      "J255AP"
+    ],
+    "size": 261353472,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/39dcb1b0-19e0-41c8-bc2c-b4a2525c2655/com_apple_MobileAsset_RecoveryOSUpdate/4f88847a7b40efb1bee66155dedc53b95ce5b5ef9c68f2c7c4a8522222837cf4.aea",
+    "version": "27.3"
   },
   {
     "build": "24H32",
@@ -13044,6 +13332,38 @@
     "version": "26.0 beta 2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone17,2"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "54114a9cee6912839c7196e8dcc6a7ed2c2b0974253ffaab145bbdf7b4833a05.aea",
+    "key": "inrz2/HyTWFMQvkCIBuCv+410pxehyHAIGCt1pHk9vI=",
+    "models": [
+      "D94AP"
+    ],
+    "os": "iOS",
+    "size": 10070917120,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/3f83cc6b-58f0-490a-9674-13c8b36ce02f/com_apple_MobileAsset_SoftwareUpdate/54114a9cee6912839c7196e8dcc6a7ed2c2b0974253ffaab145bbdf7b4833a05.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24N5307a",
+    "devices": [
+      "RealityDevice17,1"
+    ],
+    "documentation_id": "visionOS273Beta3",
+    "filename": "5472bd7f0087b5a0524d061d1d4f9924edfb8686ea2d85c8cebbc770865c49b8.aea",
+    "key": "7AE36RV524iFcm8N0Hd2oeyt4AM4DqiPfOO4g94ZVwQ=",
+    "models": [
+      "N301aAP"
+    ],
+    "os": "visionOS",
+    "size": 10169286656,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/0606be9c-90f4-4618-9c04-ede4d0af4fd0/com_apple_MobileAsset_SoftwareUpdate/5472bd7f0087b5a0524d061d1d4f9924edfb8686ea2d85c8cebbc770865c49b8.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23O5765a",
     "devices": [
       "RealityDevice17,1"
@@ -13062,6 +13382,22 @@
     "key": "O0ugURVtFPOYeRkH8EzaG6gWSM1vsg0Z85LoSAJJuEU=",
     "url": "https://updates.cdn-apple.com/2025SummerSeed/mobileassets/093-14164/5F1C1C78-0818-447E-AA24-6BDC9CB6593A/com_apple_MobileAsset_SoftwareUpdate/54b63be334c1520b5f5208be3d34a974fb4862d60427f7afc505c54936a763ca.aea",
     "version": "26.0 beta 6"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone16,1"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "555d4588f1b514b1d82c9e06005ff6c6cc6f50e473f24454be33819412598880.aea",
+    "key": "ZEbmkfeFowr1jVBgUf9sm+3sAaoLCSolWBGAros3Ppc=",
+    "models": [
+      "D83AP"
+    ],
+    "os": "iOS",
+    "size": 9476407296,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/8b52401a-111a-44c2-8e6e-3386b25b48a7/com_apple_MobileAsset_SoftwareUpdate/555d4588f1b514b1d82c9e06005ff6c6cc6f50e473f24454be33819412598880.aea",
+    "version": "27.3"
   },
   {
     "build": "24S5296d",
@@ -13116,6 +13452,20 @@
     "key": "v7T/i2ERkOGIYSgA/l6gzgxRFFQWoD0+dDsryHLVOJY=",
     "url": "https://updates.cdn-apple.com/2024SummerSeed/mobileassets/062-64290/A2B73A38-7B9E-4070-B3DC-F542BA6AABB4/com_apple_MobileAsset_SoftwareUpdate/5749c3b2b80213e4e29e37e3a093cfcdc7e79e75fa93319f64d336c844516150.aea",
     "version": "18.0 beta 7"
+  },
+  {
+    "build": "24N5307a",
+    "devices": [
+      "RealityDevice14,1"
+    ],
+    "filename": "5760306aa998f2128117b2fbf91a4a75feb47a4962190be31a608863ba46a776.aea",
+    "key": "9kKcjOE1aevHIodznQrELdgygGgb9ODQ92p9c6v2e/U=",
+    "models": [
+      "N301AP"
+    ],
+    "size": 306384896,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/8f9e185f-4b44-4683-9603-9a83544743cc/com_apple_MobileAsset_RecoveryOSUpdate/5760306aa998f2128117b2fbf91a4a75feb47a4962190be31a608863ba46a776.aea",
+    "version": "27.3"
   },
   {
     "build": "22J5557d",
@@ -13379,6 +13729,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone17,3"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "5cca18f634037fa3981bbc578df49ed291ee91e20edec33fbe1c6c65652681dc.aea",
+    "key": "jpRGH4/RNAX0Tzz/XGoINy8xXYybvor4m5vFzxQ3SJg=",
+    "models": [
+      "D47AP"
+    ],
+    "os": "iOS",
+    "size": 10017296384,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/78370cb0-f414-4bf2-af3c-44d419408884/com_apple_MobileAsset_SoftwareUpdate/5cca18f634037fa3981bbc578df49ed291ee91e20edec33fbe1c6c65652681dc.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23N619",
     "devices": [
       "RealityDevice14,1"
@@ -13419,6 +13785,22 @@
     "os": "iOS",
     "size": 9154441216,
     "url": "https://updates.cdn-apple.com/2026FallSeed/e5f307b3-315b-4755-ab79-85e07fa1a7c4/com_apple_MobileAsset_SoftwareUpdate/5dc5e14b66361960197358b66b40f188ccc4d7cd4e1ba5087b810432dcdacafb.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone14,7"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "5dd7b8757b9cdad2a5416e24a15a17910e0f6bf02d2e61376756dd82910e6f48.aea",
+    "key": "sOVJ/84f/02DBNVVPdjAOxi8r0kPfyUc7V+Oc7GkZE8=",
+    "models": [
+      "D27AP"
+    ],
+    "os": "iOS",
+    "size": 8767758336,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/a60f66d0-56c2-476e-ab58-fe78b764a195/com_apple_MobileAsset_SoftwareUpdate/5dd7b8757b9cdad2a5416e24a15a17910e0f6bf02d2e61376756dd82910e6f48.aea",
     "version": "27.3"
   },
   {
@@ -13511,6 +13893,24 @@
     "version": "2.0 beta 8"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPad13,18",
+      "iPad13,19"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "5ead7f30471e1ef2233772b52b793d0a26087ff230911f9f2f1b3a3319cd39f9.aea",
+    "key": "wFiHm35PNnJDcFP6kOEivXEe7miYlEIM/ILhl7TH+qw=",
+    "models": [
+      "J271AP",
+      "J272AP"
+    ],
+    "os": "iOS",
+    "size": 8278274048,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/f18e9b7c-4e63-46fc-8726-3fe6b22cd088/com_apple_MobileAsset_SoftwareUpdate/5ead7f30471e1ef2233772b52b793d0a26087ff230911f9f2f1b3a3319cd39f9.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24C5037i",
     "devices": [
       "iPad12,1",
@@ -13574,6 +13974,22 @@
     "version": "27.2 beta"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone18,5"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "5fd725364c84565dc61e6eb90c30fdb4c03111d98d898a223b7b2502dd423695.aea",
+    "key": "qA/AQ6PTn8heXgmDv9mC0hnnLcCSDEnhUCIIvRU+OKg=",
+    "models": [
+      "V159AP"
+    ],
+    "os": "iOS",
+    "size": 10062819328,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/29015328-3ba7-44f5-84b7-83321aa50b0f/com_apple_MobileAsset_SoftwareUpdate/5fd725364c84565dc61e6eb90c30fdb4c03111d98d898a223b7b2502dd423695.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K5093g",
     "devices": [
       "AppleTV14,1",
@@ -13583,6 +13999,28 @@
     "key": "JuPd7yZSIPgSGdNS9OwqXuEy5sTFDUNe/7om+oT6dnQ=",
     "url": "https://updates.cdn-apple.com/2026FallSeed/9a87bf51-9c2b-4f2a-a325-f8843260cd54/com_apple_MobileAsset_SoftwareUpdate/5fecafa971e60d7398775783ddd85bb3599e718908742d87d73b1bde14d656bf.aea",
     "version": "27.2 beta 2"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad14,10",
+      "iPad14,11",
+      "iPad14,8",
+      "iPad14,9"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "5ff0cbbcbfd3630e339d1bc2610a530fdf1f9920d84e437254563ec740d98d75.aea",
+    "key": "U05rB2cDA+873Uqjxg+UzQelMaUfv46hHTk0MfoC2zo=",
+    "models": [
+      "J507AP",
+      "J508AP",
+      "J537AP",
+      "J538AP"
+    ],
+    "os": "iOS",
+    "size": 9029771264,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/aaca8ab6-a826-4716-85c2-e40b875a6465/com_apple_MobileAsset_SoftwareUpdate/5ff0cbbcbfd3630e339d1bc2610a530fdf1f9920d84e437254563ec740d98d75.aea",
+    "version": "27.3"
   },
   {
     "build": "23L5766a",
@@ -13743,6 +14181,28 @@
     "version": "27.2.1"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPad15,3",
+      "iPad15,4",
+      "iPad15,5",
+      "iPad15,6"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "634aa888907fea1232d1535de0d23ca4d52e4c59357376563a4b7d9f6dd11455.aea",
+    "key": "5Zyof3c4oWY2Bwf/ugT35c1YxDd5xhRNTP9i4lEiEWk=",
+    "models": [
+      "J607AP",
+      "J608AP",
+      "J637AP",
+      "J638AP"
+    ],
+    "os": "iOS",
+    "size": 8985153536,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/dfed0050-7591-42f5-ab7a-bafda13b0ff5/com_apple_MobileAsset_SoftwareUpdate/634aa888907fea1232d1535de0d23ca4d52e4c59357376563a4b7d9f6dd11455.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23L5234a",
     "devices": [
       "AppleTV14,1",
@@ -13880,6 +14340,20 @@
     "key": "DGd2dxVVJ1MuR7fqtJoEXt1gLpmkzSc9gvGwRK5Iags=",
     "url": "https://updates.cdn-apple.com/2026SummerSeed/822f981f-8056-40fb-b53e-241dad17e772/com_apple_MobileAsset_RecoveryOSUpdate/65136e26557b95d8083fcbf788a88a90af6468e1ee6876c2aba023e91c01150f.aea",
     "version": "27.0 beta 8"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV18,1"
+    ],
+    "filename": "653b51a62159286dc8f1d69e7753cfa419e5f5674ff93c8dbfe553c9e2eec6a4.aea",
+    "key": "00Fpr3gordjOeuXxN5cZ+zUMn1Zw1aKXayHRURMdxkw=",
+    "models": [
+      "J265AP"
+    ],
+    "size": 317526016,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/9ba88853-b760-4423-8240-0ede73ab1020/com_apple_MobileAsset_RecoveryOSUpdate/653b51a62159286dc8f1d69e7753cfa419e5f5674ff93c8dbfe553c9e2eec6a4.aea",
+    "version": "27.3"
   },
   {
     "build": "25B77",
@@ -14082,6 +14556,24 @@
     "size": 3345653760,
     "url": "https://updates.cdn-apple.com/2026WinterFCS/mobileassets/047-34334/DE365D72-715A-420D-83E5-4DDCF0BDD9D3/com_apple_MobileAsset_SoftwareUpdate/6941443ef7c84c4734689429abefb507b5edefdad94d2b33325dcda25d303532.aea",
     "version": "11.6.2"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad16,1",
+      "iPad16,2"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "6941ad0a4321a21e7d3e9d88cce360e03ae0d74414b7f7d78d868cd8384bf594.aea",
+    "key": "lSagZZ78DCWT/kx7I4XrKYPpmWv5I6Q5+0izgiXxQ7I=",
+    "models": [
+      "J410AP",
+      "J411AP"
+    ],
+    "os": "iOS",
+    "size": 8991191040,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/0cc39242-e5e2-421c-a21f-62306d0f7000/com_apple_MobileAsset_SoftwareUpdate/6941ad0a4321a21e7d3e9d88cce360e03ae0d74414b7f7d78d868cd8384bf594.aea",
+    "version": "27.3"
   },
   {
     "build": "23L471",
@@ -15017,6 +15509,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone16,2"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "7eddc7a888765bccb8ce32d7d112893b9fdf0ef8a4d90431cabaffd1605322f6.aea",
+    "key": "61+lMxUnrIzKmV7SFVb99sC0dVJ1vX92OQy+49QUJT8=",
+    "models": [
+      "D84AP"
+    ],
+    "os": "iOS",
+    "size": 9476571136,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/ef58e522-f05a-4e67-9d26-77285787e825/com_apple_MobileAsset_SoftwareUpdate/7eddc7a888765bccb8ce32d7d112893b9fdf0ef8a4d90431cabaffd1605322f6.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23O5225f",
     "devices": [
       "RealityDevice14,1"
@@ -15047,6 +15555,22 @@
     "version": "2.1 beta"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,13"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "802e9e3ca7b1bf3bc56fb8a0c8087f8912ee55d1a2e30904d43c229cd2649daa.aea",
+    "key": "OhQEUFel1uorJU4rSaaYJBMg2Y+Vp9n89+amAi6vXHE=",
+    "models": [
+      "N243sAP"
+    ],
+    "os": "iOS",
+    "size": 3957223424,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/7526bb17-9c1d-4955-ba8c-6b3d47d8ec4d/com_apple_MobileAsset_SoftwareUpdate/802e9e3ca7b1bf3bc56fb8a0c8087f8912ee55d1a2e30904d43c229cd2649daa.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24S132",
     "devices": [
       "Watch7,2"
@@ -15072,6 +15596,28 @@
     "key": "KnCZOMrwEttoiqUJcfDP+ywPeTAt/0ER8rYL2wU3SfI=",
     "url": "https://updates.cdn-apple.com/2026SFallFCS/12baff0d-3dba-49f0-9dba-dbec4047b4c3/com_apple_MobileAsset_RecoveryOSUpdate/80dda07c3a2a4bdb6bc96c0c072876039f717a1298499c44692128a062d7876b.aea",
     "version": "27.0"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad17,1",
+      "iPad17,2",
+      "iPad17,3",
+      "iPad17,4"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "811a363cfc36dd1d3e54f8837a3ce79c13d0a8ac5008421a54bb0422942a33a6.aea",
+    "key": "i2YokOp/3rR0dnDdmdkSIS32jmXpb2lRsqb7npi6ko0=",
+    "models": [
+      "J817AP",
+      "J818AP",
+      "J820AP",
+      "J821AP"
+    ],
+    "os": "iOS",
+    "size": 9200713728,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/83a5e25c-0531-48d7-8181-d002ead20aea/com_apple_MobileAsset_SoftwareUpdate/811a363cfc36dd1d3e54f8837a3ce79c13d0a8ac5008421a54bb0422942a33a6.aea",
+    "version": "27.3"
   },
   {
     "build": "24K122",
@@ -15161,6 +15707,22 @@
     "os": "iOS",
     "size": 4013547520,
     "url": "https://updates.cdn-apple.com/2026FallSeed/5e367294-38cc-42e1-b6ed-b288c4c3d9d7/com_apple_MobileAsset_SoftwareUpdate/828e72b963782cacf4d5bc7901a41737d9ef8ad2c94fd31c88e060fd6e9f2c31.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV14,1"
+    ],
+    "documentation_id": "PreRelease",
+    "filename": "82be1b424cf4608f17e014ec0158146d2a16e4b86b9e335ad730859627008889.aea",
+    "key": "uu5a32UjNRyDHPBcULiUdLaiM0Xlnj/n66cCXM6g54s=",
+    "models": [
+      "J255AP"
+    ],
+    "os": "iOS",
+    "size": 582541312,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/6bd38354-60af-4a89-aa0f-f349b27001f5/com_apple_MobileAsset_SoftwareUpdate/82be1b424cf4608f17e014ec0158146d2a16e4b86b9e335ad730859627008889.aea",
     "version": "27.3"
   },
   {
@@ -15345,6 +15907,22 @@
     "os": "iOS",
     "size": 9466875904,
     "url": "https://updates.cdn-apple.com/2026FallSeed/d7af1414-8beb-4c68-b172-97982ea87b5b/com_apple_MobileAsset_SoftwareUpdate/86eb6060ae4cedb4b6ee6e35f9d4d6e0484986ff343e9405932e75c5c2465f1f.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone15,5"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "883c2d857589a7dc4c528674340dd0dfc94a6e8e4f59e157e476afc160029763.aea",
+    "key": "Y6Q6POtzi4TfpX+X6RpUMJlPbY/2UUxzB0pbnDOrzHw=",
+    "models": [
+      "D38AP"
+    ],
+    "os": "iOS",
+    "size": 8848130048,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/de391010-fada-4dde-b8b5-ab92c86184ef/com_apple_MobileAsset_SoftwareUpdate/883c2d857589a7dc4c528674340dd0dfc94a6e8e4f59e157e476afc160029763.aea",
     "version": "27.3"
   },
   {
@@ -15739,6 +16317,50 @@
     "version": "27.2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPad16,3",
+      "iPad16,4",
+      "iPad16,5",
+      "iPad16,6"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "8d85c53030e85c6392a3308cca0b7d3679d18a47e17bfa82a1ccf66823e0fb20.aea",
+    "key": "zkow3T3QWMvw9GRSt82upCyWyY5Pcfy3ETkS+5g2i5Q=",
+    "models": [
+      "J717AP",
+      "J718AP",
+      "J720AP",
+      "J721AP"
+    ],
+    "os": "iOS",
+    "size": 9615130624,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/a7b5ce5f-9f33-46c9-b251-753de3ec7390/com_apple_MobileAsset_SoftwareUpdate/8d85c53030e85c6392a3308cca0b7d3679d18a47e17bfa82a1ccf66823e0fb20.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad16,10",
+      "iPad16,11",
+      "iPad16,8",
+      "iPad16,9"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "8da2e053a640229f1f6e032ae37cb5b1113bdeafe5b316fcf58423b0cfd191be.aea",
+    "key": "IeC2iKRm7dYkcO3KIIkHJQLyxUANiufScVL2bnQHZtM=",
+    "models": [
+      "J707AP",
+      "J708AP",
+      "J737AP",
+      "J738AP"
+    ],
+    "os": "iOS",
+    "size": 9027710976,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/ea86ca9f-0e91-4390-a363-a9a11f3fde4c/com_apple_MobileAsset_SoftwareUpdate/8da2e053a640229f1f6e032ae37cb5b1113bdeafe5b316fcf58423b0cfd191be.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24J5289o",
     "devices": [
       "AudioAccessory6,1",
@@ -15748,6 +16370,22 @@
     "key": "AslKrDXxgBM3cPCul4IztS4mS1BgfMH7Wq2+61p0dmU=",
     "url": "https://updates.cdn-apple.com/2026SummerSeed/mobileassets/122-98199/B2D6F0CB-4085-44E1-841C-929DF620CB9A/com_apple_MobileAsset_RecoveryOSUpdate/8e0e90065f84583e4ea11d7abe81198235ef18d2cdbd047ad6e01f8b392ac5eb.aea",
     "version": "27.0 beta"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch8,1"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "8e21c44c7fdbc68b26dc58cce84c23f10a98d08935301e057cee22f2e8d5829c.aea",
+    "key": "5hrgKhCZqmn2zuA+07OKxZc42Sp/A76VSVW5wEl+x5k=",
+    "models": [
+      "N240AP"
+    ],
+    "os": "iOS",
+    "size": 4482039808,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/b67e7b80-c4f0-4bb9-a401-dc5a0b101ff3/com_apple_MobileAsset_SoftwareUpdate/8e21c44c7fdbc68b26dc58cce84c23f10a98d08935301e057cee22f2e8d5829c.aea",
+    "version": "27.3"
   },
   {
     "build": "23L5224d",
@@ -15937,6 +16575,22 @@
     "version": "18.5 beta 3"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone18,3"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "922eeba77014e82dc90963049036444235a90bb3f47e376ad80e7628b5ba100d.aea",
+    "key": "5/G0Y3Ewmpa/Fj+gy632ILspa9blxlzdQY00AwUShOo=",
+    "models": [
+      "V57AP"
+    ],
+    "os": "iOS",
+    "size": 10258808832,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/3915988f-aa9e-4e27-94cd-cd56243c7016/com_apple_MobileAsset_SoftwareUpdate/922eeba77014e82dc90963049036444235a90bb3f47e376ad80e7628b5ba100d.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K5286g",
     "devices": [
       "AppleTV14,1"
@@ -16016,6 +16670,22 @@
     "os": "iOS",
     "size": 8765423616,
     "url": "https://updates.cdn-apple.com/2026FallSeed/663c0114-ff1e-4610-8b9d-0fc7b187c249/com_apple_MobileAsset_SoftwareUpdate/9675ac24cb94fae2660010cf7c9afd3159aeab503a5d71a7073560022ff31f48.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone18,1"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "96dc68f1ab7f5d95eae95829e52bb772ff904426adec5835c0be5fc758764c9e.aea",
+    "key": "2Okld1Tk/lWb6qM2R9Vgq2tDzvTl3GRle7UunLEBc1I=",
+    "models": [
+      "V53AP"
+    ],
+    "os": "iOS",
+    "size": 10253504512,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/fe11ff3b-df13-4ec0-bd0c-9c0375c14fec/com_apple_MobileAsset_SoftwareUpdate/96dc68f1ab7f5d95eae95829e52bb772ff904426adec5835c0be5fc758764c9e.aea",
     "version": "27.3"
   },
   {
@@ -16116,6 +16786,22 @@
     "version": "27.0 beta 5"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,9"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "994ff2d1628b3f0d9a1a4a88219b57a73d1581769b63d7443efc6b036f41df2d.aea",
+    "key": "zgid3znnmfJXXyfMi6qXXA4RspgjF+8HdORLjuaIry8=",
+    "models": [
+      "N217bAP"
+    ],
+    "os": "iOS",
+    "size": 4023304192,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/de203f9f-871f-4d47-9608-c960ab73a33b/com_apple_MobileAsset_SoftwareUpdate/994ff2d1628b3f0d9a1a4a88219b57a73d1581769b63d7443efc6b036f41df2d.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K5298d",
     "devices": [
       "AppleTV18,1"
@@ -16164,6 +16850,22 @@
     "version": "27.3"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,10"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "9aa1d5f9afd9856482307608f44306331bc8e50f98400fc8c77a62bfc1c973aa.aea",
+    "key": "axFB+pWoqdYh2VYFi9HPEAMFnEQX+xailXgawDdb5zs=",
+    "models": [
+      "N218sAP"
+    ],
+    "os": "iOS",
+    "size": 4082040832,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/5f820186-2ffa-4277-bd68-65ee2ceb3333/com_apple_MobileAsset_SoftwareUpdate/9aa1d5f9afd9856482307608f44306331bc8e50f98400fc8c77a62bfc1c973aa.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K157",
     "devices": [
       "AppleTV14,1"
@@ -16204,6 +16906,22 @@
     "size": 3273003008,
     "url": "https://updates.cdn-apple.com/2026WinterFCS/mobileassets/047-48776/F6042E5F-E103-4443-99F9-C266278CB48B/com_apple_MobileAsset_SoftwareUpdate/9b4b07cfb367b12a6e118306dd724a5bfcfdecc4b52a9b90a3d1df16edcfba98.aea",
     "version": "11.6.2"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone19,4"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "9ba5e3f81e117a54f3fd55cdd4c9ba73be8768cc0b7a6c75cfa06c3a3f689f19.aea",
+    "key": "uuIGEyAWZ+5Hcb6xVSqKYBJC3i9aBvTnia1NZtiYaIE=",
+    "models": [
+      "V68AP"
+    ],
+    "os": "iOS",
+    "size": 11289518080,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/3c945695-1531-4fcf-9e3a-b0dc5d3dd929/com_apple_MobileAsset_SoftwareUpdate/9ba5e3f81e117a54f3fd55cdd4c9ba73be8768cc0b7a6c75cfa06c3a3f689f19.aea",
+    "version": "27.3"
   },
   {
     "build": "24K157",
@@ -16399,6 +17117,22 @@
     "key": "8gCrEFmRt+7BAw9nlqizqoOga49M7oXGq6V5dorPXKI=",
     "url": "https://updates.cdn-apple.com/2025SpringFCS/mobileassets/082-13365/037019E1-FEEB-4515-B78C-9F86AE11F4D4/com_apple_MobileAsset_MacSoftwareUpdate/9fe1c8a3ca2bdf15a557ac381dfdc92f9986058561dc9640e94d65e2821c8122.aea",
     "version": "15.4 RC 2"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,16"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "9ff33fdf356fb166dca22ae6dd0ac15e23ca8841039114fd7fba1a8835692e28.aea",
+    "key": "LNPRYfD/uMuI4y2R2PUY2NgT/Ay0Bim7S54eWfaeNXk=",
+    "models": [
+      "N244bAP"
+    ],
+    "os": "iOS",
+    "size": 4029501440,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/54b6e8a5-fe82-4f95-8840-b07ec54e1d3a/com_apple_MobileAsset_SoftwareUpdate/9ff33fdf356fb166dca22ae6dd0ac15e23ca8841039114fd7fba1a8835692e28.aea",
+    "version": "27.3"
   },
   {
     "build": "24C5049d",
@@ -16667,6 +17401,38 @@
     ],
     "size": 317554688,
     "url": "https://updates.cdn-apple.com/2026FallSeed/9b8501b0-4dce-40dd-bb95-816a433741ed/com_apple_MobileAsset_RecoveryOSUpdate/a38f465cd8d6a469fad2d9848f335eb10aeecee30b9337873a3487383fbbfa42.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,8"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "a4622db1e716ebcf0a900f97672c01e760b7c90b747758ce1b732b548a628d73.aea",
+    "key": "kQI1WUZ0h/y+5aQGoFhhSb7kYlXmGiLfE2BPJcpJQt4=",
+    "models": [
+      "N217sAP"
+    ],
+    "os": "iOS",
+    "size": 4021362688,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/dcea5920-9e42-43da-b65c-268ebc439ef6/com_apple_MobileAsset_SoftwareUpdate/a4622db1e716ebcf0a900f97672c01e760b7c90b747758ce1b732b548a628d73.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,2"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "a480642a564979b2b9101af3dc433c3fc48230304849441fc716e386f7c49068.aea",
+    "key": "qL2R8oskQK5t6x/TrX58ugQuEqRpoYIjdRaDgsAsj0o=",
+    "models": [
+      "N207bAP"
+    ],
+    "os": "iOS",
+    "size": 4012613632,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/e5bd52d9-d7bb-4c32-8ce4-df934bab1d69/com_apple_MobileAsset_SoftwareUpdate/a480642a564979b2b9101af3dc433c3fc48230304849441fc716e386f7c49068.aea",
     "version": "27.3"
   },
   {
@@ -17079,6 +17845,22 @@
     "version": "2.4 beta 2"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone18,2"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "b0e04b7d10aa5b9bed1c634ffa159ce4b9d47e49b54447fca816d6b5c94532e2.aea",
+    "key": "BuD1ZK8KBYyHKqauZIMm78qXY+mkZ2PccAhhbAPh7Gg=",
+    "models": [
+      "V54AP"
+    ],
+    "os": "iOS",
+    "size": 10247626752,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/221d839e-54b8-473e-ba83-f3dd92c9d8c0/com_apple_MobileAsset_SoftwareUpdate/b0e04b7d10aa5b9bed1c634ffa159ce4b9d47e49b54447fca816d6b5c94532e2.aea",
+    "version": "27.3"
+  },
+  {
     "build": "25G5028f",
     "devices": [
       "Mac13,1",
@@ -17247,6 +18029,28 @@
     "os": "iOS",
     "size": 10238849024,
     "url": "https://updates.cdn-apple.com/2026FallSeed/b9f61754-11d1-4408-983a-382c598e6abf/com_apple_MobileAsset_SoftwareUpdate/b2487b2b8b44f6bc7c53903d6ef29e5b9004cc3c359d3e91b953e4735e7f42c5.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPad14,3",
+      "iPad14,4",
+      "iPad14,5",
+      "iPad14,6"
+    ],
+    "documentation_id": "iPadOS273Beta3",
+    "filename": "b269dc15f15710b0189962ac6c53930b2a9df971c095ca018ccceca8118894e5.aea",
+    "key": "c1hKpGTWGuh54OaOZlK5hZRHNcFgzTZvJAuTUIB/eXw=",
+    "models": [
+      "J617AP",
+      "J618AP",
+      "J620AP",
+      "J621AP"
+    ],
+    "os": "iOS",
+    "size": 8846516224,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/e5a54394-5018-423e-8178-92ec6cec2d22/com_apple_MobileAsset_SoftwareUpdate/b269dc15f15710b0189962ac6c53930b2a9df971c095ca018ccceca8118894e5.aea",
     "version": "27.3"
   },
   {
@@ -17804,6 +18608,22 @@
     "version": "26.7.1"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone18,4"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "c1bb2b7e11e1d00f6d8fbca25d949e50744a384a368a7377bed4ea4a7d87af84.aea",
+    "key": "JQZng2/kWUE440da/Ox8h+V4fXV1FIUkL/dmPyfSNv4=",
+    "models": [
+      "D23AP"
+    ],
+    "os": "iOS",
+    "size": 10113847296,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/f69c877f-7491-4d20-83be-8f07a24131a9/com_apple_MobileAsset_SoftwareUpdate/c1bb2b7e11e1d00f6d8fbca25d949e50744a384a368a7377bed4ea4a7d87af84.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24S132",
     "devices": [
       "Watch7,18"
@@ -18033,6 +18853,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch8,4"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "cb9c7dd0afc95ebe6c86616a22d1c35dbc9b86f7775dc9f3a85628e615198509.aea",
+    "key": "NuWGmokU25fpvZyAKsozay8122cBZ2dewB/Aa8SgZQo=",
+    "models": [
+      "N238sAP"
+    ],
+    "os": "iOS",
+    "size": 4312313856,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/7255c700-bd5f-42e9-820f-c604e268aa75/com_apple_MobileAsset_SoftwareUpdate/cb9c7dd0afc95ebe6c86616a22d1c35dbc9b86f7775dc9f3a85628e615198509.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24C5037i",
     "devices": [
       "iPhone18,3"
@@ -18124,6 +18960,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24N5307a",
+    "devices": [
+      "RealityDevice14,1"
+    ],
+    "documentation_id": "visionOS273Beta3",
+    "filename": "cf093f4837fdcb12fc4389d4c4770e2eb1a38a06d208475c2fec6f799e71b235.aea",
+    "key": "wlb2ediwFroiQu45FIegXle6THdhGZdPz42/zjFp4PE=",
+    "models": [
+      "N301AP"
+    ],
+    "os": "visionOS",
+    "size": 10072547328,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/bc0447e6-18d6-4b7d-b606-b8ab9d6595a4/com_apple_MobileAsset_SoftwareUpdate/cf093f4837fdcb12fc4389d4c4770e2eb1a38a06d208475c2fec6f799e71b235.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24B156",
     "devices": [
       "iPhone18,4"
@@ -18156,6 +19008,22 @@
     "version": "27.3"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch8,2"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "cfbd2f8d74de5bed68cb5a900fccc57003c53a91e027d36b2bfd44bf0dc80366.aea",
+    "key": "5WyvIR3ZmvYItYt5EWdF+FaO3cAS0AEHYtFjsyt/Mlo=",
+    "models": [
+      "N237sAP"
+    ],
+    "os": "iOS",
+    "size": 4249542656,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/04efbac2-c32e-4959-9560-8d6f0f532c22/com_apple_MobileAsset_SoftwareUpdate/cfbd2f8d74de5bed68cb5a900fccc57003c53a91e027d36b2bfd44bf0dc80366.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24B156",
     "devices": [
       "iPhone18,2"
@@ -18170,6 +19038,22 @@
     "size": 10109566976,
     "url": "https://updates.cdn-apple.com/2026FallFCS/91bf5424-0831-4792-a951-e8cd914f6341/com_apple_MobileAsset_SoftwareUpdate/d03670c2a01805383b8f5d4df9537046bf5c33627f9ab268b11a75f1a2e32be8.aea",
     "version": "27.2.1"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV14,1"
+    ],
+    "documentation_id": "PreRelease",
+    "filename": "d0e3d287767d86a7dee1dd53cb12648800c6de0e4e4559e58e9ddf14d322f5d2.aea",
+    "key": "KKZEdFYQyZacmhlrDmvG8A+ezpBeFE1c6kT5TlaU0YE=",
+    "models": [
+      "J255AP"
+    ],
+    "os": "iOS",
+    "size": 4995645440,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/faf4544d-d845-4b20-839b-74b4f88a3897/com_apple_MobileAsset_SoftwareUpdate/d0e3d287767d86a7dee1dd53cb12648800c6de0e4e4559e58e9ddf14d322f5d2.aea",
+    "version": "27.3"
   },
   {
     "build": "24D5034f",
@@ -18367,6 +19251,22 @@
     "size": 313921536,
     "url": "https://updates.cdn-apple.com/2026FallFCS/d2e4c164-b619-4d79-968d-8e5a0b317089/com_apple_MobileAsset_RecoveryOSUpdate/d48a2ca09ffdfb427d9d1ad66d61350118de2c53ba298c88cf0933dc778685ea.aea",
     "version": "27.2"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,11"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "d4b3191975a4f29e9a7d85892e2f7527721137db7080ee5cc13f0896797e35c0.aea",
+    "key": "/OzdMT8VcRKoUHcTStZjWtUXH+P+mdYkeXv/cg6t6Ag=",
+    "models": [
+      "N218bAP"
+    ],
+    "os": "iOS",
+    "size": 4085776384,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/ef146418-20e5-42b9-9a49-a805b27558be/com_apple_MobileAsset_SoftwareUpdate/d4b3191975a4f29e9a7d85892e2f7527721137db7080ee5cc13f0896797e35c0.aea",
+    "version": "27.3"
   },
   {
     "build": "24F5042g",
@@ -18752,6 +19652,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,4"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "dcfc1dcaeb8310614fcad6ce8cce6791612087cf6ede31d5df16b3da38ea11e5.aea",
+    "key": "lpsBn+gNQXHgW2xEgj579graA4IoANZxFuVSLaPljjU=",
+    "models": [
+      "N208bAP"
+    ],
+    "os": "iOS",
+    "size": 4068892672,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/b3a75c27-f98c-4b4f-91a9-03593289189b/com_apple_MobileAsset_SoftwareUpdate/dcfc1dcaeb8310614fcad6ce8cce6791612087cf6ede31d5df16b3da38ea11e5.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24K157",
     "devices": [
       "AppleTV14,1"
@@ -18808,6 +19724,22 @@
     "key": "W3XDtihZwcvbEz0dIYaB7w1a2XkXyt14jO8QPoEjZpU=",
     "url": "https://updates.cdn-apple.com/2024SummerSeed/mobileassets/062-64324/F226B75F-7A29-4A40-9DAE-4DD301FA372F/com_apple_MobileAsset_SoftwareUpdate/ddf870f6f96a4e00fef9264efa329f15dd89b65b7c51c1f311e0063f62d98122.aea",
     "version": "2.0 beta 7"
+  },
+  {
+    "build": "24K5307a",
+    "devices": [
+      "AppleTV14,1"
+    ],
+    "documentation_id": "PreRelease",
+    "filename": "de3f84314ebc85a4b81872e791d7ef525ee9b1fde31fb63fd016ab9f8986edd4.aea",
+    "key": "J0WwaRD5wNqu3W52nRi9+7KEp036/IL6Ty8GrbI0Ei8=",
+    "models": [
+      "J255AP"
+    ],
+    "os": "iOS",
+    "size": 1715769344,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/e2bdd846-7cab-4bf4-9c70-be683b446110/com_apple_MobileAsset_SoftwareUpdate/de3f84314ebc85a4b81872e791d7ef525ee9b1fde31fb63fd016ab9f8986edd4.aea",
+    "version": "27.3"
   },
   {
     "build": "24K122",
@@ -18911,6 +19843,22 @@
     "version": "27.2"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,12"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "e2017d57d7a345164a9fb4732b90c4dc96665d655f71334812638ec1dfbe93aa.aea",
+    "key": "JFchuQXnwZ24gFm4kP4lWH1LYuaNcYYbpQ1WkveGXBo=",
+    "models": [
+      "N230AP"
+    ],
+    "os": "iOS",
+    "size": 4278439936,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/84721fba-4843-4126-b712-6caa0384661c/com_apple_MobileAsset_SoftwareUpdate/e2017d57d7a345164a9fb4732b90c4dc96665d655f71334812638ec1dfbe93aa.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24S5284h",
     "devices": [
       "Watch8,1"
@@ -18924,6 +19872,22 @@
     "os": "iOS",
     "size": 4473745408,
     "url": "https://updates.cdn-apple.com/2026FallSeed/ecf524cb-5315-408d-8e3f-9fb9d80be10c/com_apple_MobileAsset_SoftwareUpdate/e20d2647e8059b7ed15aa1259459402a1382c076e4eb476fa51f6448734d479f.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone17,5"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "e22997fdf5dfc82c3dbbb76b6aceda756a21f6a6b69ee7787b0342dea89dc00c.aea",
+    "key": "JxclIk9N3GFeMjoT77ZO+jgFa0pJfISc/RBxyeFMvf4=",
+    "models": [
+      "V59AP"
+    ],
+    "os": "iOS",
+    "size": 9291186176,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/c9183c18-0099-42f5-9d3d-59374922c840/com_apple_MobileAsset_SoftwareUpdate/e22997fdf5dfc82c3dbbb76b6aceda756a21f6a6b69ee7787b0342dea89dc00c.aea",
     "version": "27.3"
   },
   {
@@ -19170,6 +20134,22 @@
     "version": "27.2.1"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone15,2"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "e7b11d50c259cdac773f72febe7f7b8f7724823de7032a9075348d69a063783f.aea",
+    "key": "saGf5Nv6tpf67vSxpYVMmSVSBuvl3NbjGAXBU6EsHIU=",
+    "models": [
+      "D73AP"
+    ],
+    "os": "iOS",
+    "size": 8906383360,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/5c899f55-b2a1-427f-a587-8ad40e865a76/com_apple_MobileAsset_SoftwareUpdate/e7b11d50c259cdac773f72febe7f7b8f7724823de7032a9075348d69a063783f.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24C5049d",
     "devices": [
       "iPhone18,4"
@@ -19286,6 +20266,22 @@
     "version": "27.3"
   },
   {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone15,4"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "ebe95d9e830e1f08f7d4d126e528dac37c26de245bd95911602c076eb9ee23ad.aea",
+    "key": "rgWsdoQvBuSckhpsAQaEMmrsaM7DtbV54BMlM9xPse4=",
+    "models": [
+      "D37AP"
+    ],
+    "os": "iOS",
+    "size": 8848179200,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/a2a21add-b32a-4439-ac59-a0849fd0c7ed/com_apple_MobileAsset_SoftwareUpdate/ebe95d9e830e1f08f7d4d126e528dac37c26de245bd95911602c076eb9ee23ad.aea",
+    "version": "27.3"
+  },
+  {
     "build": "24C5049f",
     "devices": [
       "iPhone17,3"
@@ -19356,6 +20352,22 @@
     "version": "27.2"
   },
   {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,1"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "ed7a487a9abcc856da7bc1bf7d54c1fad441954dd0752a6cd9cc3185e4be1c03.aea",
+    "key": "bc9RT+68ab7ZzWazUqx18/ub0cebvTDdzfEVS+eeW5Y=",
+    "models": [
+      "N207sAP"
+    ],
+    "os": "iOS",
+    "size": 4021121024,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/97b53fe8-9319-41e2-86d0-325f3aa14351/com_apple_MobileAsset_SoftwareUpdate/ed7a487a9abcc856da7bc1bf7d54c1fad441954dd0752a6cd9cc3185e4be1c03.aea",
+    "version": "27.3"
+  },
+  {
     "build": "23H131",
     "devices": [
       "iPad14,10",
@@ -19417,6 +20429,22 @@
     "os": "iOS",
     "size": 10061328384,
     "url": "https://updates.cdn-apple.com/2026FallSeed/42f5461e-74d6-49be-be5e-a43fc69386f9/com_apple_MobileAsset_SoftwareUpdate/f02c9dbc8a42ddfe471412ee5ef0bf78f613819b8ddedd41103a351a10bf7bfd.aea",
+    "version": "27.3"
+  },
+  {
+    "build": "24C5058a",
+    "devices": [
+      "iPhone15,3"
+    ],
+    "documentation_id": "iOS273Beta3",
+    "filename": "f0bbc0938f76e260c37c005b5ad6634bc9706d1523c138a16710053a64abc853.aea",
+    "key": "LYbJ/1XFrnFwBQ7z5tzZ6n4slQdgvO0O3FuKH0WyQp8=",
+    "models": [
+      "D74AP"
+    ],
+    "os": "iOS",
+    "size": 8873877504,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/da63606d-00b1-4364-b748-705aa83045cf/com_apple_MobileAsset_SoftwareUpdate/f0bbc0938f76e260c37c005b5ad6634bc9706d1523c138a16710053a64abc853.aea",
     "version": "27.3"
   },
   {
@@ -19574,6 +20602,22 @@
     "key": "LFx7A4Ijq8o+iENeh9zM0i9+6snOAjlAeXPe/G7e+HU=",
     "url": "https://updates.cdn-apple.com/2026SpringSeed/mobileassets/140-31994/922DB974-86A2-49B5-961F-7F75EBAF792D/com_apple_MobileAsset_RecoveryOSUpdate/f6f6add132b5d272958ac07ee32de7f4a438998c2fb68c1991eb7c8b7a6ef148.aea",
     "version": "26.6 beta 4"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,5"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "f70e5b61bc62a3fbc77449f09d0834e2fef749a013d8af5d075aecd62f380bfb.aea",
+    "key": "Qe3rJ1bPuFBnYpZkTsi9pF8gBVxWhbC4zT7n7QC9NX0=",
+    "models": [
+      "N210AP"
+    ],
+    "os": "iOS",
+    "size": 4082630656,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/1ce8129d-b927-49e0-811b-9899bf2b215b/com_apple_MobileAsset_SoftwareUpdate/f70e5b61bc62a3fbc77449f09d0834e2fef749a013d8af5d075aecd62f380bfb.aea",
+    "version": "27.3"
   },
   {
     "build": "24S132",
@@ -19924,6 +20968,22 @@
     "size": 8188747776,
     "url": "https://updates.cdn-apple.com/2026FallFCS/915864b9-4213-478b-8aaf-2f472f6cac17/com_apple_MobileAsset_SoftwareUpdate/fdf05440162623bdef8ceb235b441295d6ff9c9c394baebb2c4e13ffc0895a2c.aea",
     "version": "26.7.3"
+  },
+  {
+    "build": "24S5304a",
+    "devices": [
+      "Watch7,17"
+    ],
+    "documentation_id": "watchOS273Beta3",
+    "filename": "fe271ac86044396b37ceff1146b7dc5d7bf6f85d8518d61c218113a1c43f910d.aea",
+    "key": "e7+xVWspm/lJjl+nSNHLfOOybawOW62OqQ1lekwkbyM=",
+    "models": [
+      "N227sAP"
+    ],
+    "os": "iOS",
+    "size": 4045496320,
+    "url": "https://updates.cdn-apple.com/2026FallSeed/63de1b28-0b1d-41cf-b3d5-7e7670682844/com_apple_MobileAsset_SoftwareUpdate/fe271ac86044396b37ceff1146b7dc5d7bf6f85d8518d61c218113a1c43f910d.aea",
+    "version": "27.3"
   },
   {
     "build": "24K5298d",
