@@ -5239,6 +5239,16 @@
     "version": "27.3"
   },
   {
+    "build": "24C65",
+    "devices": [
+      "iPhone16,1"
+    ],
+    "filename": "0605d4bddb4b9ee250c306b62084e80f639818496e393835c298d5fbcf51d7b4.aea",
+    "key": "eFMz0qOMrOOez/348k8P0qus9k8IbBkh51tM3QXULj4=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/854eed2c-c78c-41e1-a0c5-3cee8a121d2c/com_apple_MobileAsset_RecoveryOSUpdate/0605d4bddb4b9ee250c306b62084e80f639818496e393835c298d5fbcf51d7b4.aea",
+    "version": "27.3 RC"
+  },
+  {
     "build": "24B5110a",
     "devices": [
       "iPhone18,2"
@@ -6226,6 +6236,16 @@
     "version": "26.7.2"
   },
   {
+    "build": "24S309",
+    "devices": [
+      "Watch7,13"
+    ],
+    "filename": "0996e076b7db68c50215a58c52d0f143cba8552f95164e15854080fb141f2199.aea",
+    "key": "td3LMXuN3ryGr9bsBMoZ0GwC48cgePORMrvD1kISONk=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/f6a16dac-cfdc-43ed-91b2-2b0e3267875d/com_apple_MobileAsset_RecoveryOSUpdate/0996e076b7db68c50215a58c52d0f143cba8552f95164e15854080fb141f2199.aea",
+    "version": "27.3 RC"
+  },
+  {
     "build": "23A5326a",
     "devices": [
       "iPad16,1"
@@ -6574,6 +6594,19 @@
     "key": "W/Frl4nX/VTtgaZirGJQLCxiT8DBo0EVbL1JCX3tnYM=",
     "url": "https://updates.cdn-apple.com/2026SummerFCS/mobileassets/140-58802/D1863E14-8B55-4C57-8FE0-221E0E955957/com_apple_MobileAsset_RecoveryOSUpdate/0ae321a8209f15983d345692375ccc74e827fba40fd4d1109be079240c0df3fa.aea",
     "version": "26.6"
+  },
+  {
+    "build": "26C60",
+    "devices": [
+      "Mac17,10",
+      "Mac17,11",
+      "Mac17,12",
+      "Mac17,13"
+    ],
+    "filename": "0ae47675b0a8230a7afab889b24f0d612ec68a7e7a0f8367ae37facd67e8ffaf.aea",
+    "key": "h1vBh7Q5fokA3A0IlWZfiJtIlYem8OLRrE10AR+AVKA=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/8c1f32c3-493a-4eb1-a915-c9686d59cced/com_apple_MobileAsset_MacSoftwareUpdate/0ae47675b0a8230a7afab889b24f0d612ec68a7e7a0f8367ae37facd67e8ffaf.aea",
+    "version": "27.3 RC"
   },
   {
     "build": "23C5044b",
@@ -11468,6 +11501,19 @@
     "version": "27.3"
   },
   {
+    "build": "24C65",
+    "devices": [
+      "iPad16,3",
+      "iPad16,4",
+      "iPad16,5",
+      "iPad16,6"
+    ],
+    "filename": "263839e9bf5ec8b9f4c08ecc5571286516c379bb5e813efe205621e060341e95.aea",
+    "key": "HanuMDNKyj3Fr81KEwWAjkfxPcKCA2Txu9WN2u+UMB4=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/fb955196-d297-4e5f-a9b9-f3564bdf9e20/com_apple_MobileAsset_RecoveryOSUpdate/263839e9bf5ec8b9f4c08ecc5571286516c379bb5e813efe205621e060341e95.aea",
+    "version": "27.3 RC"
+  },
+  {
     "build": "24C5049f",
     "devices": [
       "iPhone19,2",
@@ -14011,6 +14057,17 @@
     "key": "ko5nXDeBQmgKOostMu9PoCnAPEUlb893Xtm/mLSc/ZQ=",
     "url": "https://updates.cdn-apple.com/2026WinterFCS/mobileassets/047-84140/4266CD4A-A403-44BE-AEE3-E413C8BBEC1A/com_apple_MobileAsset_SplatSoftwareUpdate/3af9cab3cac74561343c7d0c892ee13cce64378032e5c3d21254ecf2d50d9f53.aea",
     "version": "26.3.1 (a)"
+  },
+  {
+    "build": "24K311",
+    "devices": [
+      "AudioAccessory6,1",
+      "AudioAccessory6,1-CHN"
+    ],
+    "filename": "3b2cbccea70dd1369a5b8d2c8279c98d06fb46c5c02b946c3b6995bb7870606a.aea",
+    "key": "Ij6gIHcn6Ztov/yvqIhb6EoonZ+J1XjcguPKin2PABQ=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/06cf3a12-6c8d-4e64-acf9-f31ecc412d49/com_apple_MobileAsset_RecoveryOSUpdate/3b2cbccea70dd1369a5b8d2c8279c98d06fb46c5c02b946c3b6995bb7870606a.aea",
+    "version": "27.3 RC"
   },
   {
     "build": "22K5138e",
@@ -18221,6 +18278,16 @@
     "key": "HnOKSVIUaX/sK1kIS9i5q4GB2VHOToDFBVJx1MHcUTU=",
     "url": "https://updates.cdn-apple.com/2024SummerSeed/mobileassets/062-16382/A2897EBE-CA71-4041-8155-9637AD365FF8/com_apple_MobileAsset_SoftwareUpdate/620cb73023de7be16e901c4050a76a1cd4b4853089f82a1dd4b408d4012a56bd.aea",
     "version": "11.0 beta 2"
+  },
+  {
+    "build": "24K311",
+    "devices": [
+      "AudioAccessory11,1"
+    ],
+    "filename": "620f429b130a548f81c28e9e6979203b82f6a59760857f3e5efb77e6edbec0b4.aea",
+    "key": "E7k/f6lsnyyBna45h5Wmno21xvfFneYouLjphxU/Okk=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/9e980489-7675-46e1-b42a-c38be1d3a6ed/com_apple_MobileAsset_SoftwareUpdate/620f429b130a548f81c28e9e6979203b82f6a59760857f3e5efb77e6edbec0b4.aea",
+    "version": "27.3 RC"
   },
   {
     "build": "22K5540e",

@@ -484,6 +484,7 @@
   "23H128": true,
   "23H131": true,
   "23H20": false,
+  "23H226": true,
   "23H24": true,
   "23H30": true,
   "24A301": false,
@@ -518,5 +519,6 @@
   "24C5037i": true,
   "24C5049d": true,
   "24C5049f": true,
-  "24C5058a": true
+  "24C5058a": true,
+  "24C65": true
 }
