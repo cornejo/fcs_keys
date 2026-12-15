@@ -2672,6 +2672,22 @@
     "version": "18.7.1"
   },
   {
+    "build": "25G5511b",
+    "devices": [
+      "MacBookPro16,1",
+      "MacBookPro16,2",
+      "MacBookPro16,4",
+      "MacPro7,1",
+      "MacPro7,1-Rack",
+      "iMac20,1",
+      "iMac20,2"
+    ],
+    "filename": "01316572ef08103926e7b2718459d363d954c4bb313c830ea4a6fc622224d413.aea",
+    "key": "THdlpCYpvhgrf7uodIFeBzbv0rFViTWevChZHJdpoLM=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/9ff33d27-4bfe-4847-91f4-6a9c1a76108f/com_apple_MobileAsset_MacSoftwareUpdate/01316572ef08103926e7b2718459d363d954c4bb313c830ea4a6fc622224d413.aea",
+    "version": "26.7.5 beta"
+  },
+  {
     "build": "24B8156",
     "devices": [
       "iPad19,1"
@@ -5758,6 +5774,26 @@
     "version": "27.2 beta 2"
   },
   {
+    "build": "24S5531e",
+    "devices": [
+      "Watch7,3"
+    ],
+    "filename": "06fbba9298082e86ccdbcf4cc697c78970124aec6259af3431168158a43e848a.aea",
+    "key": "2dond8Q5GNqLZN1kut0n7WeH0/suEqq2PibinvWuKHo=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/736f0fa5-2ef3-4c97-9ae0-7cee6db47e12/com_apple_MobileAsset_RecoveryOSUpdate/06fbba9298082e86ccdbcf4cc697c78970124aec6259af3431168158a43e848a.aea",
+    "version": "27.4 beta"
+  },
+  {
+    "build": "24D5036h",
+    "devices": [
+      "iPhone17,4"
+    ],
+    "filename": "07000d92c6baf6807b3ebffef8565eaa0bb383b2cb07da62611b63cd24b3d462.aea",
+    "key": "v90Ggp2S9z4PdecoVX2d4n9351hDQV8RgjlHiOYENg0=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/262486de-51f3-4676-8ef4-c3273a6ba38e/com_apple_MobileAsset_RecoveryOSUpdate/07000d92c6baf6807b3ebffef8565eaa0bb383b2cb07da62611b63cd24b3d462.aea",
+    "version": "27.4 beta"
+  },
+  {
     "build": "23C5033h",
     "devices": [
       "iPad15,7"
@@ -6401,6 +6437,16 @@
     "key": "td3LMXuN3ryGr9bsBMoZ0GwC48cgePORMrvD1kISONk=",
     "url": "https://updates.cdn-apple.com/2026FallFCS/f6a16dac-cfdc-43ed-91b2-2b0e3267875d/com_apple_MobileAsset_RecoveryOSUpdate/0996e076b7db68c50215a58c52d0f143cba8552f95164e15854080fb141f2199.aea",
     "version": "27.3 RC"
+  },
+  {
+    "build": "24K5531f",
+    "devices": [
+      "AudioAccessory1,1"
+    ],
+    "filename": "099ac8899d88517fce88376f5453ad12b98124c33de11da2330f54bfaa597d5b.aea",
+    "key": "pjoCwzAOZj896pxa0VWwEPPBDnCpxv2WGX1t1e8zMO4=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/6448d0c0-568a-44d0-87f1-940d90bf4a6a/com_apple_MobileAsset_RecoveryOSUpdate/099ac8899d88517fce88376f5453ad12b98124c33de11da2330f54bfaa597d5b.aea",
+    "version": "27.4 beta"
   },
   {
     "build": "23A5326a",
@@ -11577,6 +11623,17 @@
     "version": "27.2"
   },
   {
+    "build": "24D5036h",
+    "devices": [
+      "iPad16,1",
+      "iPad16,2"
+    ],
+    "filename": "229868784183cd5706b73c4973b4d6aa5a293abd1a3978726dc6ae739b986f1c.aea",
+    "key": "NfKtK7ZF0rgVSb1mF/lC11/zhp6/rsYHfDHpOZLZ+nw=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/80cfbd3e-af7c-4ce8-8e41-22284adef611/com_apple_MobileAsset_RecoveryOSUpdate/229868784183cd5706b73c4973b4d6aa5a293abd1a3978726dc6ae739b986f1c.aea",
+    "version": "27.4 beta"
+  },
+  {
     "build": "24C5049f",
     "devices": [
       "iPhone18,5"
@@ -12335,6 +12392,17 @@
     "key": "H9qTS6CvuYgap6XIqYHZ8bXU1bdkIUZ7Nukp3RaxGTU=",
     "url": "https://updates.cdn-apple.com/2026SpringSeed/mobileassets/122-56149/4F67C805-0E9E-4F7A-979F-86020E5B9BBA/com_apple_MobileAsset_RecoveryOSUpdate/280c03104e95d17f76f4c333656702574b2eb52c49298f513b885260647a2e39.aea",
     "version": "26.5 beta 3"
+  },
+  {
+    "build": "24K5531f",
+    "devices": [
+      "AudioAccessory5,1",
+      "AudioAccessory5,1-CHN"
+    ],
+    "filename": "2842f6b8c1b7f080123918389ca5c7cb90b348dfd4e1d4e55571daaf7c7dc1d3.aea",
+    "key": "KjSg1fuCTUM1WGLjbMd2f33G7suDuzkFpGIvX9IHdoY=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/533e4d86-f112-4068-939c-72043561c89e/com_apple_MobileAsset_SoftwareUpdate/2842f6b8c1b7f080123918389ca5c7cb90b348dfd4e1d4e55571daaf7c7dc1d3.aea",
+    "version": "27.4 beta"
   },
   {
     "build": "22R5284o",
@@ -30796,6 +30864,82 @@
     "key": "gHONA+kiJxS0E+v88ErIgG2vJS85k3jmfbCg4eoK0LM=",
     "url": "https://updates.cdn-apple.com/2025FallSeed/mobileassets/089-99389/9AA4195D-D314-431F-A1BC-3CAD86746E84/com_apple_MobileAsset_SplatSoftwareUpdate/c96ec2eb5cd8654c20ae1519b2549e8ae69fed955dd166553123f525419c0e56.aea",
     "version": "26.3 (a)"
+  },
+  {
+    "build": "26D5036g",
+    "devices": [
+      "Mac13,1",
+      "Mac13,2",
+      "Mac14,10",
+      "Mac14,12",
+      "Mac14,13",
+      "Mac14,14",
+      "Mac14,15",
+      "Mac14,2",
+      "Mac14,3",
+      "Mac14,5",
+      "Mac14,6",
+      "Mac14,7",
+      "Mac14,8",
+      "Mac14,8-Rack",
+      "Mac14,9",
+      "Mac15,10",
+      "Mac15,11",
+      "Mac15,12",
+      "Mac15,13",
+      "Mac15,14",
+      "Mac15,3",
+      "Mac15,4",
+      "Mac15,5",
+      "Mac15,6",
+      "Mac15,7",
+      "Mac15,8",
+      "Mac15,9",
+      "Mac16,1",
+      "Mac16,10",
+      "Mac16,11",
+      "Mac16,12",
+      "Mac16,13",
+      "Mac16,2",
+      "Mac16,3",
+      "Mac16,5",
+      "Mac16,6",
+      "Mac16,7",
+      "Mac16,8",
+      "Mac16,9",
+      "Mac17,10",
+      "Mac17,11",
+      "Mac17,12",
+      "Mac17,13",
+      "Mac17,14",
+      "Mac17,15",
+      "Mac17,16",
+      "Mac17,2",
+      "Mac17,3",
+      "Mac17,4",
+      "Mac17,5",
+      "Mac17,6",
+      "Mac17,7",
+      "Mac17,8",
+      "Mac17,9",
+      "Mac18,1",
+      "Mac18,2",
+      "Mac18,5",
+      "MacBookAir10,1",
+      "MacBookPro17,1",
+      "MacBookPro18,1",
+      "MacBookPro18,2",
+      "MacBookPro18,3",
+      "MacBookPro18,4",
+      "Macmini9,1",
+      "VirtualMac2,1",
+      "iMac21,1",
+      "iMac21,2"
+    ],
+    "filename": "c97618e349c7359736a47ac2ac6ab2c1f2ec59d074ea8090264e06bc5d82524a.aea",
+    "key": "a4fKBrRxz2BHSSMof513Z5BaOVOfCUtPfV9cFDyCMo0=",
+    "url": "https://updates.cdn-apple.com/2026WinterSeed/0949468c-293f-4c14-aa76-47dc8adf4a37/com_apple_MobileAsset_SFRSoftwareUpdate/c97618e349c7359736a47ac2ac6ab2c1f2ec59d074ea8090264e06bc5d82524a.aea",
+    "version": "27.4 beta"
   },
   {
     "build": "22A5282m",
