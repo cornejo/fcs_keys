@@ -1359,6 +1359,18 @@
     "version": "18.5 beta"
   },
   {
+    "build": "26C91",
+    "devices": [
+      "Mac15,3",
+      "Mac15,4",
+      "Mac15,5"
+    ],
+    "filename": "00717df9a372612c915604b109a869a8d9c1aa5a88d9fa38ce0256be5dc983d6.aea",
+    "key": "5qvJnpPILdrLSmdaVjskIRMG3C2ZpGUeHenNU1fvnaQ=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/b250782c-5ccf-4b54-8095-315d5a69af7d/com_apple_MobileAsset_MacSoftwareUpdate/00717df9a372612c915604b109a869a8d9c1aa5a88d9fa38ce0256be5dc983d6.aea",
+    "version": "27.3.1"
+  },
+  {
     "build": "24D5036h",
     "devices": [
       "iPhone12,1"
@@ -3004,6 +3016,16 @@
     "key": "IAannao1iMrwqikpkpFyax8XRNDMcYYPrpDP4Qd6/zo=",
     "url": "https://updates.cdn-apple.com/2024FallFCS/mobileassets/062-89018/89BF6B88-AE09-4446-994E-B2B570909622/com_apple_MobileAsset_SoftwareUpdate/0190f61bc9c65bca31849ba48bf45e73c464b98f3a760339087e6d99823f4f0e.aea",
     "version": "11.1 RC"
+  },
+  {
+    "build": "24K330",
+    "devices": [
+      "AudioAccessory11,1"
+    ],
+    "filename": "01980d740f2487ffd0910851c4c957afe4edc6740d074d1553df1651d4030857.aea",
+    "key": "U0Y3uOjnOzDUAcii2qb0KgQsDq9UwkW6bYRtYC1Vkf4=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/794de322-db56-4622-92ed-20f94c5339d3/com_apple_MobileAsset_SoftwareUpdate/01980d740f2487ffd0910851c4c957afe4edc6740d074d1553df1651d4030857.aea",
+    "version": "27.3.1"
   },
   {
     "build": "23T5209m",
@@ -15858,6 +15880,17 @@
     "version": "11.0 beta"
   },
   {
+    "build": "24H350",
+    "devices": [
+      "Mac16,12",
+      "Mac16,13"
+    ],
+    "filename": "3dd8cdfb482e1b4db769e4caa18c69e2d61d58756f89fabf740693d3fba0b9b1.aea",
+    "key": "1xKrydBBVDVWmouO4wxoN2+IBHgmcEbJz8wo2JQBKMA=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/ae237098-e4c4-415d-8da0-3e72af3fa0fc/com_apple_MobileAsset_MacSoftwareUpdate/3dd8cdfb482e1b4db769e4caa18c69e2d61d58756f89fabf740693d3fba0b9b1.aea",
+    "version": "15.8.5"
+  },
+  {
     "build": "23D770890v",
     "devices": [
       "iPad14,9"
@@ -16551,6 +16584,16 @@
     "size": 9210089472,
     "url": "https://updates.cdn-apple.com/2026WinterSeed/9692b81d-f100-4f8a-9d45-95f34d483a55/com_apple_MobileAsset_SoftwareUpdate/4272d44f3b316175a211ffb569f6567b06bd46acb2e9a9e860db79a563662b31.aea",
     "version": "27.4"
+  },
+  {
+    "build": "25G450",
+    "devices": [
+      "Mac17,2"
+    ],
+    "filename": "4274851475b1fded9d07edb959d869e46dc44c5cf925dbe427a10cae9d3db602.aea",
+    "key": "Qvg+IrCO1Jf1Wymc33p3w919+I3GMdg83y4NZV0ayWU=",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/8bad4d31-78e4-442c-bc1e-67fc5313147d/com_apple_MobileAsset_MacSoftwareUpdate/4274851475b1fded9d07edb959d869e46dc44c5cf925dbe427a10cae9d3db602.aea",
+    "version": "26.7.5"
   },
   {
     "build": "24D5036h",
